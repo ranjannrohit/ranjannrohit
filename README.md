@@ -58,87 +58,75 @@ class RohitRanjan:
 
 <!-- ━━━━━━━━━━━━━━━━ EXPERIENCE ━━━━━━━━━━━━━━━━ -->
 
+## 💼 Currently Engineering
+
+<img src="https://img.icons8.com/3d-fluency/94/bank.png" width="48" alt="FinTech"/>
+
+### TaxTeck — Software Developer
+
+**FinTech · Artificial Intelligence · Software Engineering**
+
+Building software and working on AI solutions in a FinTech startup, with a focus on solving real-world problems through intelligent, data-driven technology.
+
 <div align="center">
+<table>
+<tr>
+<td align="center" width="33%"><img src="https://img.icons8.com/fluency/96/source-code.png" width="44" alt="Software"/><br/><b>Software Engineering</b><br/><sub>Digital applications</sub></td>
+<td align="center" width="33%"><img src="https://img.icons8.com/fluency/96/artificial-intelligence.png" width="44" alt="AI"/><br/><b>Applied AI</b><br/><sub>Intelligent solutions</sub></td>
+<td align="center" width="33%"><img src="https://img.icons8.com/fluency/96/bank.png" width="44" alt="Finance"/><br/><b>FinTech</b><br/><sub>Financial technology</sub></td>
+</tr>
+</table>
+</div>
 
-<h2>💼 Currently Engineering</h2>
+<!-- ━━━━━━━━━━━━━━━━ TECH STACK ━━━━━━━━━━━━━━━━ -->
 
-<img src="https://img.icons8.com/3d-fluency/94/bank.png" width="75" alt="FinTech"/>
+## ⚡ Technology Stack
 
-<h2>TaxTeck</h2>
-
-<strong>Software Developer · FinTech Startup</strong>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/●_CURRENTLY_WORKING-059669?style=flat-square"/>
-
-<p>
-Working at the intersection of software development,<br/>
-artificial intelligence and financial technology.
-</p>
+<div align="center">
 
 <table>
 <tr>
-<td align="center" width="33%">
-<img src="https://img.icons8.com/fluency/96/source-code.png" width="65"/><br/>
-<strong>Engineering</strong>
+<td align="center" width="50%">
+<b>Languages & Development</b><br/><br/>
+<img src="https://skillicons.dev/icons?i=python,js,mysql,git,github&amp;theme=dark&amp;perline=5" alt="Python, JavaScript, MySQL, Git, GitHub"/><br/>
+<sub>Python · JavaScript · SQL · Git · GitHub</sub>
 </td>
-<td align="center" width="33%">
-<img src="https://img.icons8.com/fluency/96/artificial-intelligence.png" width="65"/><br/>
-<strong>Artificial Intelligence</strong>
+<td align="center" width="50%">
+<b>AI & Data</b><br/><br/>
+<img src="https://img.icons8.com/fluency/96/artificial-intelligence.png" width="44" alt="AI"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="44" alt="Pandas"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="44" alt="NumPy"/><br/>
+<sub>Applied AI · Pandas · NumPy</sub>
 </td>
-<td align="center" width="33%">
-<img src="https://img.icons8.com/fluency/96/bank.png" width="65"/><br/>
-<strong>FinTech</strong>
+</tr>
+<tr>
+<td align="center">
+<b>Cloud & Data Engineering</b><br/><br/>
+<img src="https://skillicons.dev/icons?i=aws,azure&amp;theme=dark" alt="AWS and Azure"/><br/>
+<sub>AWS · Azure · Microsoft Fabric</sub>
+</td>
+<td align="center">
+<b>Analytics & Business Intelligence</b><br/><br/>
+<img src="https://img.icons8.com/color/96/power-bi.png" width="44" alt="Power BI"/>
+<img src="https://img.icons8.com/color/96/tableau-software.png" width="44" alt="Tableau"/>
+<img src="https://img.icons8.com/color/96/microsoft-excel-2019.png" width="44" alt="Excel"/><br/>
+<sub>Power BI · Tableau · Excel</sub>
 </td>
 </tr>
 </table>
 
 </div>
 
-<br/>
-
-<!-- ━━━━━━━━━━━━━━━━ TECH STACK ━━━━━━━━━━━━━━━━ -->
+### 🧠 AI Engineering — Areas of Interest
 
 <div align="center">
 
-<h2>⚡ My Technology Universe</h2>
-
-<img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="120"/>
-
-<h3>Programming & Development</h3>
-
-<img src="https://skillicons.dev/icons?i=python,mysql,git,github&theme=dark&perline=4"/>
-
-<br/><br/>
-
-<h3>Artificial Intelligence & Data</h3>
-
-<img src="https://img.icons8.com/fluency/96/artificial-intelligence.png" width="48" alt="AI"/>
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" alt="Pandas"/>
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" alt="NumPy"/>
-
-<br/><br/>
-
-<h3>Analytics & Business Intelligence</h3>
-
-<img src="https://img.icons8.com/color/96/power-bi.png" width="48" alt="Power BI"/>
-&nbsp;&nbsp;
-<img src="https://img.icons8.com/color/96/tableau-software.png" width="48" alt="Tableau"/>
-&nbsp;&nbsp;
-<img src="https://img.icons8.com/color/96/microsoft-excel-2019.png" width="48" alt="Excel"/>
-
-<br/><br/>
-
-<h3>Exploring Cloud & Data Engineering</h3>
-
-<img src="https://skillicons.dev/icons?i=azure&theme=dark" width="48" alt="Azure"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Microsoft%20Fabric-6366F1?style=flat-square"/>
+<img src="https://img.shields.io/badge/Generative_AI-172554?style=for-the-badge" alt="Generative AI"/>
+<img src="https://img.shields.io/badge/LLMs-312E81?style=for-the-badge" alt="LLMs"/>
+<img src="https://img.shields.io/badge/AI_Agents-164E63?style=for-the-badge" alt="AI Agents"/>
+<img src="https://img.shields.io/badge/RAG-312E81?style=for-the-badge" alt="RAG"/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-172554?style=for-the-badge" alt="Prompt Engineering"/>
+<img src="https://img.shields.io/badge/AI_Automation-164E63?style=for-the-badge" alt="AI Automation"/>
 
 </div>
 
