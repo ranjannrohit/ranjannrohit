@@ -1,151 +1,210 @@
 
+<!-- ================= HEADER ================= -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Rohit%20Ranjan&fontSize=45&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Software%20Developer%20%7C%20AI%20%7C%20FinTech&descAlignY=55&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:020024,50:090979,100:00d4ff&text=ROHIT%20RANJAN&fontSize=65&fontColor=ffffff&stroke=00D9FF&strokeWidth=1&animation=fadeIn&fontAlignY=40&desc=SOFTWARE%20DEVELOPER%20%E2%80%A2%20AI%20%E2%80%A2%20FINTECH&descSize=17&descAlignY=65"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Software+Developer+%40+TaxTeck;Building+at+the+Intersection+of+AI+%26+FinTech;Turning+Ideas+into+Intelligent+Applications;Software+Development+%7C+AI+%7C+Data+Analytics;Always+Learning.+Always+Building."/>
+<a href="https://github.com/ranjannrohit">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=850&height=65&lines=%3E_+Software+Developer+%40+TaxTeck;%3E_+Building+Intelligent+FinTech+Solutions;%3E_+Exploring+the+Future+of+AI;%3E_+Code.+Innovate.+Build.+Repeat."/>
+</a>
 
-<br>
+<br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-10K%2B%20Followers-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](YOUR_PORTFOLIO)
-[![Email](https://img.shields.io/badge/Email-Let's%20Connect-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rohitranjan09082002@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ranjannrohit)
+<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%"/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=ranjannrohit&color=blueviolet&style=flat-square&label=PROFILE+VIEWS)
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-10K%2B%20NETWORK-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-EXPLORE-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO)
+[![Gmail](https://img.shields.io/badge/EMAIL-CONNECT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rohitranjan09082002@gmail.com)
+
+<img src="https://komarev.com/ghpvc/?username=ranjannrohit&label=PROFILE+VISITORS&color=0891b2&style=for-the-badge"/>
 
 </div>
 
----
+<!-- ================= ABOUT ================= -->
 
-## 👨‍💻 About Me
+## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="35"> About Me
+
+<img align="right" width="350" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif"/>
+
+```python
+class Developer:
+    def __init__(self):
+        self.name = "Rohit Ranjan"
+        self.role = "Software Developer"
+        self.company = "TaxTeck"
+        self.industry = "FinTech"
+        self.focus = [
+            "Software Development",
+            "Artificial Intelligence",
+            "Financial Technology"
+        ]
+        self.location = "India"
+
+    def mission(self):
+        return "Build. Innovate. Create Impact."
+
+me = Developer()
+```
+
+💻 Software Developer at **TaxTeck**
+
+🤖 Working with Artificial Intelligence
+
+💳 Building in the FinTech ecosystem
+
+📊 Background in Analytics & Business Intelligence
+
+🚀 Passionate about intelligent digital products
+
+<br clear="both"/>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%"/>
+
+<!-- ================= EXPERIENCE ================= -->
+
+## 💼 Where I Build
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=TaxTeck+%7C+FinTech+Startup"/>
+
+![Role](https://img.shields.io/badge/ROLE-SOFTWARE%20DEVELOPER-00D9FF?style=for-the-badge)
+![Industry](https://img.shields.io/badge/INDUSTRY-FINTECH-8B5CF6?style=for-the-badge)
+![Domain](https://img.shields.io/badge/DOMAIN-AI-00C853?style=for-the-badge)
+
+</div>
 
 <table>
 <tr>
-<td width="65%">
+<td width="55%">
 
-I'm a **Software Developer at TaxTeck**, a FinTech startup, working at the intersection of **Software Development, Artificial Intelligence and Financial Technology**.
+### Engineering the Future of Finance
 
-My background in Data Analytics and Business Intelligence helps me approach software development with a data-driven mindset.
+Currently working at **TaxTeck**, a FinTech startup, where software development meets artificial intelligence.
 
-- 💼 Currently working at **TaxTeck**
-- 🤖 Working on AI-powered solutions
-- 💳 Building software in the FinTech ecosystem
-- 🚀 Passionate about intelligent digital products
-- 📊 Experienced in Data Analytics & Business Intelligence
-- ☁️ Exploring Azure, Microsoft Fabric & Data Engineering
-- 🌱 Continuously learning and building
-- 📍 Based in India
+My focus lies at the intersection of:
+
+- 💻 Software Engineering
+- 🧠 Artificial Intelligence
+- 💳 Financial Technology
+- ⚡ Intelligent Solutions
+- 📊 Data-Driven Innovation
 
 </td>
-<td width="35%">
+<td width="45%">
 
-<img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="100%"/>
+<img width="100%" src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif"/>
 
 </td>
 </tr>
 </table>
 
----
+<!-- ================= HIGHLIGHTS ================= -->
 
-## 💼 Professional Experience
-
-### Software Developer @ TaxTeck
-
-![FinTech](https://img.shields.io/badge/Industry-FinTech-00C853?style=flat-square)
-![AI](https://img.shields.io/badge/Domain-Artificial%20Intelligence-8B5CF6?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Currently%20Working-2EA44F?style=flat-square)
-
-Working in a FinTech startup environment, combining software development and artificial intelligence to contribute to technology-driven financial solutions.
-
-**Areas of focus:**
-
-- Software Development
-- Artificial Intelligence
-- FinTech Applications
-- Intelligent Digital Solutions
-- Data-Driven Problem Solving
-
----
-
-## ⚡ Career Highlights
+## ⚡ Impact in Numbers
 
 <div align="center">
 
-| 🚀 Products | 📊 Dashboards | 📈 Data Records | 👥 Leadership | 🏆 Hackathons |
-|:---:|:---:|:---:|:---:|:---:|
-| 100+ Users | 5+ Built | 200K+ Analyzed | 15 Interns Led | 5+ Participated |
+<img src="https://img.shields.io/badge/100%2B-PRODUCT%20USERS-00D9FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/200K%2B-RECORDS%20ANALYZED-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/5%2B-DASHBOARDS-00C853?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/15-INTERNS%20LED-FF6B6B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/5%2B-HACKATHONS-FFB800?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/10K%2B-LINKEDIN%20FOLLOWERS-0077B5?style=for-the-badge"/>
 
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%"/>
 
-## 🛠️ Technical Arsenal
+<!-- ================= TECH STACK ================= -->
 
-### 💻 Programming & Development
+## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="30"> Technology Arsenal
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<div align="center">
 
-### 🤖 Artificial Intelligence & Data
+### 💻 Languages & Development
 
-![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI%20Agents-8B5CF6?style=for-the-badge)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Data Analytics](https://img.shields.io/badge/Data%20Analytics-009688?style=for-the-badge)
+<img src="https://skillicons.dev/icons?i=python,mysql,git,github&theme=dark"/>
+
+### 🤖 Artificial Intelligence & Analytics
+
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI%20Agents-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 
 ### 📊 Business Intelligence
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
 
-### ☁️ Cloud & Emerging Technologies
+### ☁️ Exploring Cloud & Data Engineering
 
-![Azure](https://img.shields.io/badge/Microsoft%20Azure-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-742774?style=for-the-badge)
-![FinTech](https://img.shields.io/badge/FinTech-00C853?style=for-the-badge)
+<img src="https://skillicons.dev/icons?i=azure&theme=dark"/>
 
----
+<br/>
 
-## 🚀 Featured Projects
+<img src="https://img.shields.io/badge/Microsoft%20Fabric-742774?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Data%20Engineering-00D9FF?style=for-the-badge"/>
+
+<br/><br/>
+
+<img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="90"/>
+<img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="90"/>
+<img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385b1974d1.gif" width="90"/>
+
+</div>
+
+<!-- ================= PROJECTS ================= -->
+
+## 🚀 Things I've Built
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=From+Ideas+to+Real+Products;Artificial+Intelligence+%2B+Engineering;Building+Technology+That+Matters"/>
+
+</div>
 
 <table>
-
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 InsightFlow
+<h3 align="center">🤖 InsightFlow</h3>
 
-**AI-Powered Data Analysis Agent**
+<div align="center">
 
-An intelligent data analysis product designed to help users extract meaningful insights from data.
+<img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="100"/>
 
-- AI-powered analytics
-- Intelligent data exploration
-- 100+ users
+![AI](https://img.shields.io/badge/AI-POWERED-8B5CF6?style=flat-square)
+![Users](https://img.shields.io/badge/USERS-100%2B-00C853?style=flat-square)
 
-![AI](https://img.shields.io/badge/AI-8B5CF6?style=flat-square)
-![Analytics](https://img.shields.io/badge/Analytics-0078D4?style=flat-square)
+</div>
+
+An AI-powered data analysis agent designed to transform raw data into meaningful insights.
+
+**Focus:** AI Agents · Analytics · Product Development
 
 </td>
 <td width="50%" valign="top">
 
-### 🏥 HealthTrackk
+<h3 align="center">🏥 HealthTrackk</h3>
 
-**AI-Powered Healthcare Platform**
+<div align="center">
 
-A digital healthcare product integrating AI chatbot capabilities into the user experience.
+<img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="100"/>
 
-- AI chatbot
-- Digital healthcare
-- Deployed product
+![AI](https://img.shields.io/badge/AI-CHATBOT-00D9FF?style=flat-square)
+![Health](https://img.shields.io/badge/HEALTH-TECH-00C853?style=flat-square)
 
-![Healthcare](https://img.shields.io/badge/HealthTech-00C853?style=flat-square)
-![AI](https://img.shields.io/badge/AI-8B5CF6?style=flat-square)
+</div>
+
+An AI-enabled healthcare platform with integrated chatbot capabilities.
+
+**Focus:** AI · Healthcare · Digital Products
 
 </td>
 </tr>
@@ -153,134 +212,156 @@ A digital healthcare product integrating AI chatbot capabilities into the user e
 <tr>
 <td width="50%" valign="top">
 
-### 🌍 Global Health Analysis
+<h3 align="center">🌍 Global Health Analytics</h3>
 
-**Global Healthcare Data Analytics**
+<div align="center">
 
-Exploring healthcare trends across countries and years through data analysis and visualization.
+![Countries](https://img.shields.io/badge/190%2B-COUNTRIES-00D9FF?style=for-the-badge)
+![Years](https://img.shields.io/badge/10-YEARS-8B5CF6?style=flat-square)
 
-- 190+ countries
-- 10 years of data
-- Global health insights
+</div>
 
-![Data](https://img.shields.io/badge/Data%20Analytics-0078D4?style=flat-square)
+Analyzing global healthcare trends across countries and years.
+
+**Focus:** Data Analysis · Visualization · Insights
 
 </td>
 <td width="50%" valign="top">
 
-### 🛒 Retail Analytics Dashboard
+<h3 align="center">📊 Retail Intelligence</h3>
 
-**Omnichannel Business Intelligence**
+<div align="center">
 
-A dashboard project focused on retail performance, sales trends and business KPIs.
+![BI](https://img.shields.io/badge/BUSINESS-INTELLIGENCE-F2C811?style=for-the-badge)
 
-- Sales analytics
-- KPI visualization
-- Business performance tracking
+</div>
 
-![BI](https://img.shields.io/badge/Business%20Intelligence-F2C811?style=flat-square&logoColor=black)
+Omnichannel sales analytics and business performance dashboards.
+
+**Focus:** Sales Analytics · KPIs · Reporting
 
 </td>
 </tr>
 
 <tr>
-<td colspan="2" valign="top">
+<td colspan="2">
 
-### 👥 HR Analytics
+<h3 align="center">👥 HR Analytics & Attrition Prediction</h3>
 
-**Employee Attrition & Workforce Analytics**
+<div align="center">
 
-A data analytics project exploring employee attrition, workforce segmentation and predictive insights.
+Workforce analytics, employee segmentation and attrition prediction.
 
-![Predictive Analytics](https://img.shields.io/badge/Predictive%20Analytics-FF6F00?style=flat-square)
+![Analytics](https://img.shields.io/badge/PREDICTIVE-ANALYTICS-FF6B6B?style=for-the-badge)
+
+</div>
 
 </td>
 </tr>
-
 </table>
 
 <div align="center">
 
-[![Explore Repositories](https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge&logo=github)](https://github.com/ranjannrohit?tab=repositories)
+<a href="https://github.com/ranjannrohit?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW%20ALL%20PROJECTS-Explore%20Repositories-00D9FF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%"/>
 
-## 🎯 Current Focus
+<!-- ================= GITHUB STATS ================= -->
 
-```yaml
-developer:
-  name: Rohit Ranjan
-  role: Software Developer
-  company: TaxTeck
-  industry: FinTech
-
-  working_on:
-    - Software Development
-    - Artificial Intelligence
-    - FinTech Solutions
-
-  interests:
-    - AI Agents
-    - Intelligent Automation
-    - Financial Technology
-    - Data Engineering
-    - Cloud Technologies
-
-  background:
-    - Data Analytics
-    - Business Intelligence
-    - Dashboard Development
-
-  mindset: Learn. Build. Improve. Repeat.
-```
-
----
-
-## 📊 GitHub Statistics
+## 📊 Developer Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ranjannrohit&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ranjannrohit&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=A78BFA&text_color=FFFFFF&ring_color=00D9FF"/>
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ranjannrohit&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://streak-stats.demolab.com?user=ranjannrohit&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00D9FF&sideLabels=A78BFA&dates=FFFFFF"/>
 
-<br><br>
+<br/><br/>
 
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranjannrohit&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranjannrohit&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF"/>
 
 </div>
 
----
+<!-- ================= TROPHIES ================= -->
 
-## 📈 Contribution Activity
+## 🏆 GitHub Achievements
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ranjannrohit&theme=tokyo-night&hide_border=true&area=true"/>
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=ranjannrohit&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=7"/>
 
 </div>
 
----
+<!-- ================= ACTIVITY GRAPH ================= -->
 
-## 🤝 Let's Connect
+## 📈 Contribution Timeline
 
 <div align="center">
 
-I'm interested in connecting with developers, AI enthusiasts,
-FinTech innovators and people building meaningful technology.
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ranjannrohit&bg_color=0d1117&color=00d9ff&line=a78bfa&point=ffffff&area=true&hide_border=true&custom_title=The%20Journey%20of%20Building"/>
 
-**Software Development • Artificial Intelligence • FinTech**
+</div>
 
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN)
+<!-- ================= SNAKE ANIMATION ================= -->
 
-[![Email](https://img.shields.io/badge/Send%20an%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rohitranjan09082002@gmail.com)
+## 🐍 Watch My Contributions Get Eaten
 
----
+<div align="center">
 
-### "Building intelligent software for a smarter financial future."
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ranjannrohit/ranjannrohit/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ranjannrohit/ranjannrohit/output/github-contribution-grid-snake.svg"/>
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/ranjannrohit/ranjannrohit/output/github-contribution-grid-snake.svg"/>
+</picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>
+</div>
+
+<!-- ================= QUOTE ================= -->
+
+<div align="center">
+
+<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%"/>
+
+## 💭 Developer Mindset
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=1200&color=A78BFA&center=true&vCenter=true&width=850&lines=Think+Beyond+the+Code.;Build+With+Purpose.;Innovate+Without+Limits.;The+Future+is+Intelligent."/>
+
+</div>
+
+<!-- ================= CONNECT ================= -->
+
+## 🤝 Let's Build Something Amazing
+
+<div align="center">
+
+<img src="https://user-images.githubusercontent.com/74038190/212749695-ae2c5a1a-1d2b-4de6-9f06-0cb2247a45d8.gif" width="300"/>
+
+<br/>
+
+**Open to connecting with developers, AI builders and FinTech innovators.**
+
+<br/>
+
+<a href="YOUR_LINKEDIN">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
+&nbsp;
+<a href="mailto:rohitranjan09082002@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail"/>
+</a>
+&nbsp;
+<a href="https://github.com/ranjannrohit">
+<img src="https://skillicons.dev/icons?i=github"/>
+</a>
+
+<br/><br/>
+
+### ⚡ Building Today. Innovating Tomorrow. ⚡
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:020024,50:090979,100:00d4ff&animation=twinkling"/>
 
 </div>
