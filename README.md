@@ -1,29 +1,12 @@
-
-<!-- ━━━━━━━━━━━━━━━━ HERO ━━━━━━━━━━━━━━━━ -->
-
 <div align="center">
 
-<img width="100%" src="./assets/ai-hero.svg" alt="Rohit Ranjan — animated 3D-style robot and chatbot"/>
+<img width="100%" src="./assets/ai-hero.svg" alt="Rohit Ranjan — animated robot chatbot"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&height=55&lines=Software+Developer+%40+TaxTeck;Where+AI+Meets+Financial+Technology;Building+Intelligent+Software;Engineering+Ideas+into+Reality"/>
-
-<p>
-  <strong>Software Engineering</strong> &nbsp;·&nbsp;
-  <strong>Artificial Intelligence</strong> &nbsp;·&nbsp;
-  <strong>FinTech</strong>
-</p>
-
-
-<a href="https://github.com/ranjannrohit"><img src="https://skillicons.dev/icons?i=github" width="42" alt="GitHub"/></a>
+<a href="https://github.com/ranjannrohit"><img src="https://skillicons.dev/icons?i=github" width="36" alt="GitHub"/></a>
 &nbsp;&nbsp;
-<a href="mailto:rohitranjan09082002@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="42" alt="Email"/></a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/STATUS-BUILDING%20THE%20FUTURE-0891B2?style=flat-square"/>
-<img src="https://komarev.com/ghpvc/?username=ranjannrohit&color=6366F1&style=flat-square&label=VISITORS"/>
+<a href="mailto:rohitranjan09082002@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="36" alt="Email"/></a>
 
 </div>
 
