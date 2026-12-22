@@ -19,7 +19,7 @@
 <table>
 <tr>
 <td width="62%" valign="middle">
-<p>I'm an <strong>AI Developer at TaxTeck</strong>, building systems at the intersection of artificial intelligence and data.</p>
+<p>I'm a <strong>Software Developer at TaxTeck</strong>, building systems at the intersection of artificial intelligence and data.</p>
 <p>I work with machine learning, LLM applications, RAG pipelines, agentic AI workflows, ETL and analytics automation.</p>
 <p>I also share practical lessons to help beginners understand AI and data without unnecessary jargon.</p>
 </td>
@@ -32,13 +32,13 @@
 ## Professional Experience
 
 <table>
-<tr><td align="center" width="65" valign="middle"><img src="https://img.icons8.com/fluency/96/artificial-intelligence.png" width="36" alt="AI Developer"/></td><td valign="middle"><strong>TaxTeck</strong><br/>AI Developer<br/><sub>Machine learning models, LLM applications, RAG pipelines, agentic AI workflows, ETL and analytics automation.</sub></td><td valign="middle" align="right"><sub>Sep 2026 – Present</sub></td></tr>
-<tr><td align="center" width="65" valign="middle"><img src="https://img.icons8.com/fluency/96/combo-chart.png" width="36" alt="Data Analyst"/></td><td valign="middle"><strong>Central Training And Placement Cell</strong><br/>Data Analyst<br/><sub>Data analysis in the training and placement cell.</sub></td><td valign="middle" align="right"><sub>Aug 2025 – Aug 2026</sub></td></tr>
-<tr><td align="center" width="65" valign="middle"><img src="https://img.icons8.com/fluency/96/dashboard.png" width="36" alt="Data Analytics Intern (BI & Reporting)"/></td><td valign="middle"><strong>Infotact Solutions</strong><br/>Data Analytics Intern (BI & Reporting)<br/><sub>Business intelligence and reporting.</sub></td><td valign="middle" align="right"><sub>Mar – May 2026</sub></td></tr>
-<tr><td align="center" width="65" valign="middle"><img src="https://img.icons8.com/fluency/96/pie-chart.png" width="36" alt="Data Visualization Intern"/></td><td valign="middle"><strong>Infosys Springboard</strong><br/>Data Visualization Intern<br/><sub>Data visualization.</sub></td><td valign="middle" align="right"><sub>Dec 2025 – Feb 2026</sub></td></tr>
-<tr><td align="center" width="65" valign="middle"><img src="https://img.icons8.com/fluency/96/database.png" width="36" alt="Data Analyst Intern"/></td><td valign="middle"><strong>Blue Planet Infosolutions Pvt. Ltd.</strong><br/>Data Analyst Intern<br/><sub>Data analytics.</sub></td><td valign="middle" align="right"><sub>Jun – Nov 2025</sub></td></tr>
-<tr><td align="center" width="65" valign="middle"><img src="https://img.icons8.com/fluency/96/python.png" width="36" alt="Python Developer Intern"/></td><td valign="middle"><strong>VaultofCodes</strong><br/>Python Developer Intern<br/><sub>Python development.</sub></td><td valign="middle" align="right"><sub>May – Jun 2025</sub></td></tr>
-<tr><td align="center" width="65" valign="middle"><img src="https://img.icons8.com/fluency/96/government.png" width="36" alt="E-Governance Data Analyst Specialist Intern"/></td><td valign="middle"><strong>Yuva Intern</strong><br/>E-Governance Data Analyst Specialist Intern<br/><sub>Data analysis in e-governance.</sub></td><td valign="middle" align="right"><sub>Apr 2025</sub></td></tr>
+<tr><td align="center" width="65" valign="middle"><strong>TT</strong></td><td valign="middle"><strong>TaxTeck</strong><br/>Software Developer<br/><sub>Machine learning models, LLM applications, RAG pipelines, agentic AI workflows, ETL and analytics automation.</sub></td><td valign="middle" align="right"><sub>Sep 2026 – Present</sub></td></tr>
+<tr><td align="center" width="65" valign="middle"><img src="https://www.google.com/s2/favicons?domain=vbspuniversity.org&amp;sz=128" width="36" alt="Central Training And Placement Cell website icon"/></td><td valign="middle"><strong>Central Training And Placement Cell</strong><br/>Data Analyst<br/><sub>Data analysis in the training and placement cell.</sub></td><td valign="middle" align="right"><sub>Aug 2025 – Aug 2026</sub></td></tr>
+<tr><td align="center" width="65" valign="middle"><img src="https://www.google.com/s2/favicons?domain=infotact.in&amp;sz=128" width="36" alt="Infotact Solutions website icon"/></td><td valign="middle"><strong>Infotact Solutions</strong><br/>Data Analytics Intern (BI & Reporting)<br/><sub>Business intelligence and reporting.</sub></td><td valign="middle" align="right"><sub>Mar – May 2026</sub></td></tr>
+<tr><td align="center" width="65" valign="middle"><img src="https://www.google.com/s2/favicons?domain=infosys.com&amp;sz=128" width="36" alt="Infosys Springboard website icon"/></td><td valign="middle"><strong>Infosys Springboard</strong><br/>Data Visualization Intern<br/><sub>Data visualization.</sub></td><td valign="middle" align="right"><sub>Dec 2025 – Feb 2026</sub></td></tr>
+<tr><td align="center" width="65" valign="middle"><img src="https://www.google.com/s2/favicons?domain=blueplanetsolutions.com&amp;sz=128" width="36" alt="Blue Planet Infosolutions Pvt. Ltd. website icon"/></td><td valign="middle"><strong>Blue Planet Infosolutions Pvt. Ltd.</strong><br/>Data Analyst Intern<br/><sub>Data analytics.</sub></td><td valign="middle" align="right"><sub>Jun – Nov 2025</sub></td></tr>
+<tr><td align="center" width="65" valign="middle"><img src="https://www.google.com/s2/favicons?domain=vaultofcodes.in&amp;sz=128" width="36" alt="VaultofCodes website icon"/></td><td valign="middle"><strong>VaultofCodes</strong><br/>Python Developer Intern<br/><sub>Python development.</sub></td><td valign="middle" align="right"><sub>May – Jun 2025</sub></td></tr>
+<tr><td align="center" width="65" valign="middle"><strong>YI</strong></td><td valign="middle"><strong>Yuva Intern</strong><br/>E-Governance Data Analyst Specialist Intern<br/><sub>Data analysis in e-governance.</sub></td><td valign="middle" align="right"><sub>Apr 2025</sub></td></tr>
 </table>
 
 ## Technical Skills
