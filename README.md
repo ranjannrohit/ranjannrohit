@@ -3,9 +3,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:080C18,50:172554,100:6366F1&text=Rohit%20Ranjan&fontSize=65&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=Building%20Intelligence.%20Engineering%20Impact.&descSize=17&descAlignY=55"/>
-
-<img src="https://media.giphy.com/media/3o7TKTDn976rzVgky4/giphy.gif" width="220" alt="Animated robot"/>
+<img width="100%" src="./assets/ai-hero.svg" alt="Rohit Ranjan — animated 3D-style robot and chatbot"/>
 
 <br/>
 
@@ -17,8 +15,7 @@
   <strong>FinTech</strong>
 </p>
 
-<a href="YOUR_LINKEDIN"><img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn"/></a>
-&nbsp;&nbsp;
+
 <a href="https://github.com/ranjannrohit"><img src="https://skillicons.dev/icons?i=github" width="42" alt="GitHub"/></a>
 &nbsp;&nbsp;
 <a href="mailto:rohitranjan09082002@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="42" alt="Email"/></a>
@@ -164,39 +161,6 @@ artificial intelligence and financial technology.
 
 <br/>
 
-<!-- ━━━━━━━━━━━━━━━━ AI ASSISTANT ━━━━━━━━━━━━━━━━ -->
-
-<div align="center">
-
-<h2>🧠 Inside My Digital Workspace</h2>
-
-<img src="https://img.icons8.com/3d-fluency/94/chatbot.png" width="90" alt="AI Chatbot"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&height=50&lines=Initializing+Rohit.AI...;Loading+Software+Engineering...;Connecting+AI+with+FinTech...;All+Systems+Operational."/>
-
-</div>
-
-```text
-╭──────────────────────────────────────────╮
-│  ROHIT.AI                  ● ONLINE      │
-├──────────────────────────────────────────┤
-│                                          │
-│  USER  > What are you building?          │
-│                                          │
-│  AI    > Intelligent software at the     │
-│          intersection of AI and FinTech. │
-│                                          │
-│  USER  > What's your mission?             │
-│                                          │
-│  AI    > Solve problems. Build products. │
-│          Create meaningful impact.       │
-│                                          │
-│  STATUS: Learning and building...        │
-╰──────────────────────────────────────────╯
-```
-
-<br/>
-
 <!-- ━━━━━━━━━━━━━━━━ PROJECTS ━━━━━━━━━━━━━━━━ -->
 
 <div align="center">
@@ -211,13 +175,13 @@ artificial intelligence and financial technology.
 <tr>
 <td width="50%" align="center" valign="top">
 
-<img src="https://img.icons8.com/3d-fluency/94/brain.png" width="75"/>
+<img src="./assets/insightflow.svg" width="280" alt="Animated data analysis charts"/>
 
 <h3>InsightFlow</h3>
 
-<strong>AI Data Analysis Agent</strong>
+<strong>Data Analysis Platform</strong>
 
-<p>Intelligent data exploration and meaningful insights powered by AI.</p>
+<p>A data analysis platform for exploring data and uncovering meaningful insights.</p>
 
 <code>Artificial Intelligence</code>
 <code>Analytics</code>
@@ -426,8 +390,7 @@ OPTIONAL: Enable after generating Pac-Man animation.
 
 <br/>
 
-<a href="YOUR_LINKEDIN"><img src="https://skillicons.dev/icons?i=linkedin" width="45"/></a>
-&nbsp;&nbsp;
+
 <a href="mailto:rohitranjan09082002@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="45"/></a>
 &nbsp;&nbsp;
 <a href="https://github.com/ranjannrohit"><img src="https://skillicons.dev/icons?i=github" width="45"/></a>
